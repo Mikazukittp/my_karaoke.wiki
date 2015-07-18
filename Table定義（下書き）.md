@@ -1,43 +1,65 @@
-##Song
+# categories
 |型|変数名|サンプル値|備考|
 |:---:|:---:|:---:|:---:|
-||title|||
-||artist|||
-||url|||
-||category_id|||
-
-##Relation
+|string|name|||
+|text|description|||
+|datetime|created_at|||
+|datetime|updated_at|||
+# category_songs
 |型|変数名|サンプル値|備考|
 |:---:|:---:|:---:|:---:|
-||song_id|1||
-||category_id||
-
-##Category
+|integer|category_id|||
+|integer|song_id|||
+|datetime|created_at|||
+|datetime|updated_at|||
+# category_user_types
 |型|変数名|サンプル値|備考|
 |:---:|:---:|:---:|:---:|
-||name|1||
-||user_type_id||
-
-##UserType
+|integer|category_id|||
+|integer|user_type_id|||
+|datetime|created_at|||
+|datetime|updated_at|||
+# genders
 |型|変数名|サンプル値|備考|
 |:---:|:---:|:---:|:---:|
-||generation_id|||
-||gender_id|||
-
-##User
+|string|name|||
+|datetime|created_at|||
+|datetime|updated_at|||
+# generations
 |型|変数名|サンプル値|備考|
 |:---:|:---:|:---:|:---:|
-||name|1||
-||email|3||
-||pass|3||
-
-##Generation
+|string|name|||
+|integer|value|||
+|datetime|created_at|||
+|datetime|updated_at|||
+# scores
 |型|変数名|サンプル値|備考|
 |:---:|:---:|:---:|:---:|
-||name|1||
-||value|3||
-
-##Gender
+|integer|user_id|||
+|integer|category_id|||
+|integer|song_id|||
+|datetime|created_at|||
+|datetime|updated_at|||
+# songs
 |型|変数名|サンプル値|備考|
 |:---:|:---:|:---:|:---:|
-||name|1||
+|string|title|||
+|string|artist|||
+|datetime|created_at|||
+|datetime|updated_at|||
+# user_types
+|型|変数名|サンプル値|備考|
+|:---:|:---:|:---:|:---:|
+|integer|generation_id|||
+|integer|gender_id|||
+|datetime|created_at|||
+|datetime|updated_at|||
+# users
+|型|変数名|サンプル値|備考|
+|:---:|:---:|:---:|:---:|
+|string|name|||
+|string|email|||
+|string|encrypted_password|||
+|integer|user_type_id|||
+|datetime|created_at|||
+|datetime|updated_at|||
